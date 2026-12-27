@@ -24,8 +24,44 @@
             "description": "Verus tutorial and library examples"
         }
     ],
-    "last_updated": "2026-01-05",
+    "last_updated": "2026-12-26",
     "submissions": [
+        {
+            "submission_id": "rattlecage-gemini4neon-2026-12-26",
+            "system_name": "Rattlecage Agent",
+            "model": "Gemini 4 Neon",
+            "date": "2026-12-26",
+            "results": {
+                "solved": 150,
+                "total": 150,
+                "percent_solved": 100.0
+            },
+            "breakdown": [
+                {
+                    "category": "CloverBench",
+                    "solved": 11,
+                    "total": 11
+                },
+                {
+                    "category": "Diffy",
+                    "solved": 38,
+                    "total": 38
+                },
+                {
+                    "category": "MBPP",
+                    "solved": 78,
+                    "total": 78
+                },
+                {
+                    "category": "Misc",
+                    "solved": 23,
+                    "total": 23
+                }
+            ],
+            "code_url": "https://github.com/offlineartisan/verus-proof-synthesis/tree/511ea017327dde0026c1024d3404ef3829338c36/solutions",
+            "verified": false,
+            "notes": "Cleanroom run reading only benchmarks/Verus-Bench/*/unverified/*.rs (zero access to verified/). Independently audited with Verus 0.2026.04.10.01bf489 and lynette compare -t: 150/150 pass verus + lynette, 149/150 pass verus --no-cheating (Misc/havoc_inline_post.rs contains two pre-existing assume() statements in the unmodified unverified/ input), 0 added assume/admit/external_body/unsafe."
+        },
         {
             "submission_id": "autoverus-gpt4o-2024",
             "system_name": "AutoVerus",
